@@ -1,2 +1,2 @@
-# mtc-infra-prod
-This is repo for terraform code. Lorem ipsum dolor.
+# This is a prod terraform code repository for infra developers.
+The infra was last modified by: Stanislav Krasavin
